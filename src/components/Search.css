@@ -1,0 +1,35 @@
+.search
+
+{
+    margin:20px 11%;
+}
+
+.search > input
+{
+    width:100%;
+    font-size:20px;
+    border:0;
+    color:#AAA;
+    text-align:center;
+}
+
+.search > input:focus
+{
+    outline:none;
+    border-bottom:solid 1px #CCC;
+}
+
+.radio
+{
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+}
+
+.pagination
+{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin:20px 11%;
+}
