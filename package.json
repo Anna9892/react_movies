@@ -2,8 +2,7 @@
   "name": "react_movies",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://anna9892.github.io/react_movies/",
-
+  "homepage": " https://anna9892.github.io/react_movies/",
   "dependencies": {
     "@testing-library/dom": "^10.4.2",
     "@testing-library/jest-dom": "^6.9.1",
